@@ -99,8 +99,8 @@ I'm always open to interesting projects, internship opportunities, and collabora
   <a href="https://github.com/coderTanisha22"><img src="https://img.shields.io/badge/GitHub-coderTanisha22-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-<p align="center" style="margin-top: 70px;">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=90&color=0:0f172a,50:4338ca,100:06b6d4&text=Still%20figuring%20out%20life%2C%20but%20at%20least%20my%20models%20are%20converging.&fontColor=ffffff&fontSize=20&fontAlignY=55" width="100%" alt="Still figuring out life, but at least my models are converging." />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=Still%20figuring%20out%20life%2C%20but%20at%20least%20my%20models%20are%20converging.&fontColor=ffffff&fontSize=18&fontAlignY=90" width="100%" alt="Still figuring out life, but at least my models are converging." />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:06b6d4,50:4338ca,100:0f172a&section=footer" width="100%" alt="" />
